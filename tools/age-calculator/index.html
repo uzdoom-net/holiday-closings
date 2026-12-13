@@ -2,11 +2,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Age Calculator — How Old Am I? | Holiday Closings</title>
 <meta name="description" content="Free age calculator: enter your date of birth to get your exact age in years, months and days.">
-<link rel="canonical" href="https://holidayclosings.com/tools/age-calculator/"><link rel="stylesheet" href="/style.css">
+<link rel="canonical" href="https://holidayclosings.com/tools/age-calculator/"><link rel="stylesheet" href="/holiday-closings/style.css">
 <meta property="og:title" content="Age Calculator — How Old Am I?"><meta property="og:type" content="website">
 </head><body>
-<header><a href="/">Holiday Closings</a></header>
-<nav><a href="/us/federal-holidays-2027/">US Holidays</a><a href="/uk/bank-holidays-2027/">UK Bank Holidays</a><a href="/school-closings/">School Closings</a><a href="/ramadan-2027/">Ramadan 2027</a><a href="/countdown/">Countdowns</a><a href="/tools/">Tools</a></nav>
+<header><a href="/holiday-closings/">Holiday Closings</a></header>
+<nav><a href="/holiday-closings/us/federal-holidays-2027/">US Holidays</a><a href="/holiday-closings/uk/bank-holidays-2027/">UK Bank Holidays</a><a href="/holiday-closings/school-closings/">School Closings</a><a href="/holiday-closings/ramadan-2027/">Ramadan 2027</a><a href="/holiday-closings/countdown/">Countdowns</a><a href="/holiday-closings/tools/">Tools</a></nav>
 <main><h1>Age Calculator</h1><p class="answer"><strong>Enter your date of birth</strong> to calculate your exact age in years, months and days.</p>
 <div class="card"><label>Date of birth: <input type="date" id="dob"></label><br>
 <label>Age at date: <input type="date" id="at"></label><br>
@@ -18,5 +18,5 @@ var y=a.getFullYear()-d.getFullYear(),m=a.getMonth()-d.getMonth(),day=a.getDate(
 if(day<0){m--;day+=new Date(a.getFullYear(),a.getMonth(),0).getDate()}if(m<0){y--;m+=12}
 var total=Math.floor((a-d)/864e5);
 document.getElementById('out').textContent='You are '+y+' years, '+m+' months and '+day+' days old ('+total.toLocaleString()+' days total).';}</script><p class="meta">Last updated: 13 December 2026. Sources are cited on each page; always confirm with the official source before travelling or visiting a store.</p></main>
-<footer>Holiday Closings — holiday dates, closings, store hours and countdowns for the USA and UK.<br><a href="/about/" style="color:#cfe6f7">About</a> · <a href="/contact/" style="color:#cfe6f7">Contact</a></footer>
+<footer>Holiday Closings — holiday dates, closings, store hours and countdowns for the USA and UK.<br><a href="/holiday-closings/about/" style="color:#cfe6f7">About</a> · <a href="/holiday-closings/contact/" style="color:#cfe6f7">Contact</a></footer>
 </body></html>
