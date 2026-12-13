@@ -11,12 +11,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Extract site zip to repository root
+      - name: Extract preview zip and replace site files at repository root
         run: |
           set -euo pipefail
           rm -rf /tmp/site-extract
           mkdir -p /tmp/site-extract
-          unzip -q holidays-site-deploy.zip -d /tmp/site-extract
+          unzip -q holidays-site-preview-deploy.zip -d /tmp/site-extract
           src=/tmp/site-extract
           if [ ! -f "$src/index.html" ]; then
             count=$(find "$src" -mindepth 1 -maxdepth 1 | wc -l)
@@ -29,10 +29,14 @@ jobs:
           fi
           echo "Extracted root: $src"
           ls -la "$src"
+          test -f "$src/index.html"
+          grep -o '/holiday-closings/style.css' "$src/index.html" | head -n 1
+          find . -mindepth 1 -maxdepth 1 ! -name '.git' ! -name '.github' ! -name '*.zip' -exec rm -rf {} +
           cp -a "$src"/. ./
           test -f index.html
           echo "HTML pages in repository:"
           find . -name '*.html' -not -path './.git/*' | wc -l
+          ls -la
       - name: Commit extracted site files
         run: |
           git config user.name "github-actions[bot]"
@@ -42,5 +46,5 @@ jobs:
             echo "No changes to commit"
             exit 0
           fi
-          git commit -m "Unpack holidays site files to repository root"
+          git commit -m "Replace site with fixed-path preview files"
           git push
