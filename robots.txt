@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://holidayclosings.com/sitemap.xml
