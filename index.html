@@ -4,30 +4,239 @@
 <meta name="description" content="How many days until Christmas, Ramadan, Halloween and every holiday — live countdown tool, verified 2027 holiday dates, school closings, store hours and calculators.">
 <link rel="canonical" href="https://holidayclosings.com/"><link rel="stylesheet" href="/holiday-closings/style.css">
 <meta property="og:title" content="Holiday Countdown, Dates, Closings &amp; Store Hours"><meta property="og:type" content="website">
-</head><body>
-<header><a href="/holiday-closings/">Holiday Closings</a></header>
-<nav><a href="/holiday-closings/us/federal-holidays-2027/">US Holidays</a><a href="/holiday-closings/uk/bank-holidays-2027/">UK Bank Holidays</a><a href="/holiday-closings/school-closings/">School Closings</a><a href="/holiday-closings/ramadan-2027/">Ramadan 2027</a><a href="/holiday-closings/countdown/">Countdowns</a><a href="/holiday-closings/tools/">Tools</a></nav>
-<main><h1>How Many Days Until…?</h1>
-<div class="card"><label>Pick a holiday: <select id="ev"><option value="2027-12-25">Christmas 2027</option><option value="2027-02-08">Ramadan 2027 (expected)</option><option value="2027-03-10">Eid al-Fitr 2027 (expected)</option><option value="2027-10-31">Halloween 2027</option><option value="2027-11-25">Thanksgiving 2027</option><option value="2027-05-09">Mother's Day 2027</option><option value="2027-03-28">Easter 2027</option><option value="2028-01-01">New Year 2028</option><option value="2027-02-15">Presidents Day 2027</option><option value="2027-01-18">MLK Day 2027</option></select></label>
-<div class="cd" id="cd">Loading…</div>
-<p style="text-align:center">or choose your own date: <input type="date" id="custom"></p></div>
+</head><body class="home">
+<div class="masthead">
+  <div class="dateline"><span id="today">Sunday, 13 December 2026</span><span class="dateline-r">USA &amp; UK Edition</span></div>
+  <a class="paper-name" href="/holiday-closings/">Holiday Closings</a>
+  <p class="paper-tag">Holiday dates, school closings, store hours &amp; countdowns — verified, updated, no guesswork.</p>
+</div>
+<nav class="catnav">
+  <a href="/holiday-closings/us/federal-holidays-2027/">US Holidays</a>
+  <a href="/holiday-closings/uk/bank-holidays-2027/">UK Bank Holidays</a>
+  <a href="/holiday-closings/school-closings/">School Closings</a>
+  <a href="/holiday-closings/ramadan-2027/">Ramadan &amp; Eid</a>
+  <a href="/holiday-closings/store-hours/">Store Hours</a>
+  <a href="/holiday-closings/countdown/">Countdowns</a>
+  <a href="/holiday-closings/tools/">Tools</a>
+</nav>
+<main class="front">
+
+  <!-- Lead feature: the tool -->
+  <section class="feature">
+    <p class="kicker">The Countdown</p>
+    <h1>How Many Days Until…?</h1>
+    <p class="feature-dek">Pick a holiday and watch the clock. Every date below is the verified 2027 date; Ramadan and Eid are marked expected, pending the moon sighting.</p>
+    <div class="feature-box">
+      <label class="feature-label">Pick a holiday
+        <select id="ev"><option value="2027-12-25">Christmas 2027</option><option value="2027-02-08">Ramadan 2027 (expected)</option><option value="2027-03-10">Eid al-Fitr 2027 (expected)</option><option value="2027-10-31">Halloween 2027</option><option value="2027-11-25">Thanksgiving 2027</option><option value="2027-05-09">Mother's Day 2027</option><option value="2027-03-28">Easter 2027</option><option value="2028-01-01">New Year 2028</option><option value="2027-02-15">Presidents Day 2027</option><option value="2027-01-18">MLK Day 2027</option></select>
+      </label>
+      <div class="cd" id="cd">Loading…</div>
+      <p class="feature-own">or choose your own date: <input type="date" id="custom"></p>
+    </div>
+    <p class="feature-links">More clocks: <a href="/holiday-closings/countdown/days-until-christmas/">Days until Christmas</a> · <a href="/holiday-closings/countdown/days-until-ramadan/">Days until Ramadan</a> · <a href="/holiday-closings/countdown/days-until-halloween/">Days until Halloween</a> · <a href="/holiday-closings/countdown/">All countdowns</a></p>
+  </section>
 <script>var sel=document.getElementById('ev'),cus=document.getElementById('custom');
 function u(){var v=cus.value||sel.value;var t=new Date(v+'T00:00:00');var d=t-new Date();
 if(d<0){document.getElementById('cd').textContent='That day has passed — pick another!';return}
 var days=Math.floor(d/864e5),h=Math.floor(d/36e5)%24,m=Math.floor(d/6e4)%60,s=Math.floor(d/1e3)%60;
 document.getElementById('cd').textContent=days+' days '+h+' hrs '+m+' min '+s+' sec';}
-sel.onchange=function(){cus.value='';u()};cus.onchange=u;u();setInterval(u,1000);</script>
-<div class="grid">
-<a href="/holiday-closings/tools/age-calculator/"><strong>Age Calculator</strong><br>Exact age in years, months, days</a>
-<a href="/holiday-closings/tools/final-grade-calculator/"><strong>Final Grade Calculator</strong><br>Score needed on your final</a>
-<a href="/holiday-closings/countdown/"><strong>All Countdowns</strong><br>Every holiday</a></div>
-<div class="card"><h2>Latest articles</h2><p><a href="/holiday-closings/store-hours/walmart/christmas-2027/">Is Walmart Open on Christmas Day 2027?</a></p><p><a href="/holiday-closings/ramadan-2027/">Sehri & Iftar Times — 30 Cities</a></p><p><a href="/holiday-closings/uk/school-holidays-2027/">UK Council School Term Dates 2026-27</a></p><p><a href="/holiday-closings/us/christmas-2028/">Christmas 2028 — Date & Closures</a></p><p><a href="/holiday-closings/bank-hours/thanksgiving-2027/">Are Banks Open on Thanksgiving 2027?</a></p><p><a href="/holiday-closings/school-closings/">School Closings by State</a></p><p><a href="/holiday-closings/uk/bank-holidays-2027/">UK Bank Holidays 2027</a></p><p><a href="/holiday-closings/is-the-post-office-open-today/">Is the Post Office Open Today?</a></p></div>
-<div class="card"><h2>Browse</h2><div class="grid">
-<a href="/holiday-closings/us/federal-holidays-2027/"><strong>US Holidays 2027</strong></a>
-<a href="/holiday-closings/uk/bank-holidays-2027/"><strong>UK Bank Holidays 2027</strong></a>
-<a href="/holiday-closings/school-closings/"><strong>School Closings</strong></a>
-<a href="/holiday-closings/ramadan-2027/"><strong>Ramadan 2027</strong></a>
-<a href="/holiday-closings/store-hours/"><strong>Store Holiday Hours</strong></a>
-<a href="/holiday-closings/tools/"><strong>Tools</strong></a></div></div><p class="meta">Last updated: 13 December 2026. Sources are cited on each page; always confirm with the official source before travelling or visiting a store.</p></main>
-<footer>Holiday Closings — holiday dates, closings, store hours and countdowns for the USA and UK.<br><a href="/holiday-closings/about/" style="color:#cfe6f7">About</a> · <a href="/holiday-closings/contact/" style="color:#cfe6f7">Contact</a></footer>
+sel.onchange=function(){cus.value='';u()};cus.onchange=u;u();setInterval(u,1000);
+document.getElementById('today').textContent=new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});</script>
+
+  <!-- Latest -->
+  <section class="section">
+    <h2 class="section-head"><span>Latest Articles</span></h2>
+    <div class="lead-grid">
+      <article class="story lead-story">
+        <p class="story-cat">Store Hours</p>
+        <h3><a href="/holiday-closings/store-hours/walmart/christmas-2027/">Is Walmart Open on Christmas Day 2027?</a></h3>
+        <p class="story-ex">Walmart closes on Christmas Day and Thanksgiving. What the chain's official policy means for Christmas Eve hours, and which stores stay open instead.</p>
+        <p class="story-date">Updated 13 December 2026</p>
+      </article>
+      <div class="story-list">
+        <article class="story">
+          <p class="story-cat">Ramadan &amp; Eid</p>
+          <h3><a href="/holiday-closings/ramadan-2027/">Sehri &amp; Iftar Times for 30 Cities</a></h3>
+          <p class="story-ex">Day-by-day Ramadan 2027 timetables for London, New York, Toronto, Dubai and 26 more cities, with the calculation method stated on every page.</p>
+          <p class="story-date">Updated 13 December 2026</p>
+        </article>
+        <article class="story">
+          <p class="story-cat">UK School Holidays</p>
+          <h3><a href="/holiday-closings/uk/school-holidays-2027/">UK Council School Term Dates, 2026–27</a></h3>
+          <p class="story-ex">Term dates and half terms from official council pages — Birmingham, Leeds, Manchester, Kent and more, checked one council at a time.</p>
+          <p class="story-date">Updated 13 December 2026</p>
+        </article>
+        <article class="story">
+          <p class="story-cat">Bank Hours</p>
+          <h3><a href="/holiday-closings/bank-hours/thanksgiving-2027/">Are Banks Open on Thanksgiving 2027?</a></h3>
+          <p class="story-ex">Thanksgiving is a Federal Reserve holiday, so banks close. The full list of 2027 bank holidays and what still works on the day.</p>
+          <p class="story-date">Updated 13 December 2026</p>
+        </article>
+        <article class="story">
+          <p class="story-cat">Post Office</p>
+          <h3><a href="/holiday-closings/is-the-post-office-open-today/">Is the Post Office Open Today?</a></h3>
+          <p class="story-ex">USPS closes on federal holidays. Check today's status and the holiday schedule before you make the trip.</p>
+          <p class="story-date">Updated 13 December 2026</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- US Holidays -->
+  <section class="section">
+    <h2 class="section-head"><span><a href="/holiday-closings/us/federal-holidays-2027/">US Holidays</a></span></h2>
+    <div class="cols">
+      <article class="story">
+        <p class="story-cat">Federal Holidays</p>
+        <h3><a href="/holiday-closings/us/federal-holidays-2027/">US Federal Holidays 2027: The Full List</a></h3>
+        <p class="story-ex">All 11 federal holidays with observed days — including July 4 on a Sunday and Christmas on a Saturday in 2027.</p>
+        <p class="story-date">2027 calendar</p>
+      </article>
+      <article class="story">
+        <p class="story-cat">January 2027</p>
+        <h3><a href="/holiday-closings/us/mlk-day-2027/">MLK Day 2027 Falls on Monday, 18 January</a></h3>
+        <p class="story-ex">What is open and what closes for Martin Luther King Jr. Day — banks, post offices, schools and stores.</p>
+        <p class="story-date">18 January 2027</p>
+      </article>
+      <article class="story">
+        <p class="story-cat">February 2027</p>
+        <h3><a href="/holiday-closings/us/presidents-day-2027/">Presidents Day 2027: Monday, 15 February</a></h3>
+        <p class="story-ex">The federal holiday, the sales weekend, and which services take the day off.</p>
+        <p class="story-date">15 February 2027</p>
+      </article>
+      <article class="story">
+        <p class="story-cat">Spring 2027</p>
+        <h3><a href="/holiday-closings/us/easter-2027/">Easter 2027 Is Sunday, 28 March</a></h3>
+        <p class="story-ex">Good Friday closures, Easter Sunday store hours, and why some chains close while others open.</p>
+        <p class="story-date">28 March 2027</p>
+      </article>
+      <article class="story">
+        <p class="story-cat">November 2027</p>
+        <h3><a href="/holiday-closings/us/thanksgiving-2027/">Thanksgiving 2027: Thursday, 25 November</a></h3>
+        <p class="story-ex">Which stores close for the holiday, which open on Black Friday, and the post office schedule.</p>
+        <p class="story-date">25 November 2027</p>
+      </article>
+      <article class="story">
+        <p class="story-cat">December 2027</p>
+        <h3><a href="/holiday-closings/us/christmas-2027/">Christmas 2027 Falls on a Saturday</a></h3>
+        <p class="story-ex">Federal offices observe it on Friday 24 December. Store, bank and mail schedules for the holiday weekend.</p>
+        <p class="story-date">25 December 2027</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Ramadan & Eid -->
+  <section class="section">
+    <h2 class="section-head"><span><a href="/holiday-closings/ramadan-2027/">Ramadan &amp; Eid</a></span></h2>
+    <div class="cols">
+      <article class="story">
+        <p class="story-cat">Ramadan 2027</p>
+        <h3><a href="/holiday-closings/ramadan-2027/">Ramadan 2027 Expected to Begin 8 February</a></h3>
+        <p class="story-ex">The expected start date, why it stays provisional until the moon is sighted, and sehri–iftar timetables for 30 cities.</p>
+        <p class="story-date">Expected 8 February 2027</p>
+      </article>
+      <article class="story">
+        <p class="story-cat">Eid al-Fitr</p>
+        <h3><a href="/holiday-closings/eid-2027/">Eid al-Fitr 2027: Expected Around 9–10 March</a></h3>
+        <p class="story-ex">How the date is decided, and how families in the USA and UK plan around a date confirmed at the last moment.</p>
+        <p class="story-date">Expected March 2027</p>
+      </article>
+      <article class="story">
+        <p class="story-cat">Eid al-Adha</p>
+        <h3><a href="/holiday-closings/eid-al-adha-2027/">Eid al-Adha 2027: Expected Around 16 May</a></h3>
+        <p class="story-ex">The provisional date for the festival of sacrifice, with the same moon-sighting caveat explained plainly.</p>
+        <p class="story-date">Expected May 2027</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Store Hours -->
+  <section class="section">
+    <h2 class="section-head"><span><a href="/holiday-closings/store-hours/">Store Hours</a></span></h2>
+    <div class="cols">
+      <article class="story">
+        <p class="story-cat">Walmart</p>
+        <h3><a href="/holiday-closings/store-hours/walmart/christmas-2027/">Walmart on Christmas: Closed, as Every Year</a></h3>
+        <p class="story-ex">One of only two days Walmart shuts its doors. Christmas Eve hours and the alternatives that stay open.</p>
+        <p class="story-date">Updated 13 December 2026</p>
+      </article>
+      <article class="story">
+        <p class="story-cat">Costco</p>
+        <h3><a href="/holiday-closings/store-hours/costco/christmas-2027/">Costco Holiday Closures: Seven Days a Year</a></h3>
+        <p class="story-ex">Costco closes more often than most chains. The full closure list so a warehouse trip is never wasted.</p>
+        <p class="story-date">Updated 13 December 2026</p>
+      </article>
+      <article class="story">
+        <p class="story-cat">Target</p>
+        <h3><a href="/holiday-closings/store-hours/target/christmas-2027/">Target Christmas Hours and Closures</a></h3>
+        <p class="story-ex">Target closes on Thanksgiving and Christmas Day — and Easter too. What that means for last-minute shopping.</p>
+        <p class="story-date">Updated 13 December 2026</p>
+      </article>
+      <article class="story">
+        <p class="story-cat">Pharmacies</p>
+        <h3><a href="/holiday-closings/store-hours/cvs/christmas-2027/">CVS and Walgreens: Open When Others Close</a></h3>
+        <p class="story-ex">Drugstores keep reduced holiday hours, which makes them the fallback for essentials on Christmas Day.</p>
+        <p class="story-date">Updated 13 December 2026</p>
+      </article>
+    </div>
+    <p class="section-more">All chains: <a href="/holiday-closings/store-hours/">Walmart · Target · Costco · CVS · Walgreens · Kroger · Home Depot · Lowe's · Best Buy · McDonald's · Starbucks · Dollar General</a></p>
+  </section>
+
+  <!-- School Closings -->
+  <section class="section">
+    <h2 class="section-head"><span><a href="/holiday-closings/school-closings/">School Closings</a></span></h2>
+    <div class="cols">
+      <article class="story">
+        <p class="story-cat">United States</p>
+        <h3><a href="/holiday-closings/school-closings/">School Closings by State: Where to Check</a></h3>
+        <p class="story-ex">Snow-day decisions are made district by district. Every state page links the official source — no stale "closed today" lists.</p>
+        <p class="story-date">All 50 states</p>
+      </article>
+      <article class="story">
+        <p class="story-cat">United Kingdom</p>
+        <h3><a href="/holiday-closings/uk/bank-holidays-2027/">UK Bank Holidays 2027, Nation by Nation</a></h3>
+        <p class="story-ex">England, Scotland, Wales and Northern Ireland each keep a different list, substitute days included.</p>
+        <p class="story-date">2027 calendar</p>
+      </article>
+      <article class="story">
+        <p class="story-cat">United Kingdom</p>
+        <h3><a href="/holiday-closings/uk/school-holidays-2027/">UK School Holidays by Council</a></h3>
+        <p class="story-ex">Official term dates for the big councils, because half term in Leeds is not half term in Kent.</p>
+        <p class="story-date">2026–27 school year</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Tools -->
+  <section class="section">
+    <h2 class="section-head"><span><a href="/holiday-closings/tools/">Tools</a></span></h2>
+    <div class="cols">
+      <article class="story">
+        <p class="story-cat">Calculator</p>
+        <h3><a href="/holiday-closings/tools/age-calculator/">Age Calculator</a></h3>
+        <p class="story-ex">Your exact age in years, months and days, worked out from your date of birth.</p>
+        <p class="story-date">Free tool</p>
+      </article>
+      <article class="story">
+        <p class="story-cat">Calculator</p>
+        <h3><a href="/holiday-closings/tools/final-grade-calculator/">Final Grade Calculator</a></h3>
+        <p class="story-ex">The score you need on the final exam to finish with the grade you want.</p>
+        <p class="story-date">Free tool</p>
+      </article>
+      <article class="story">
+        <p class="story-cat">Countdowns</p>
+        <h3><a href="/holiday-closings/countdown/">Every Holiday Countdown</a></h3>
+        <p class="story-ex">Live clocks for Christmas, Ramadan, Eid, Halloween, Thanksgiving, Easter and more.</p>
+        <p class="story-date">Live clocks</p>
+      </article>
+    </div>
+  </section>
+
+  <p class="colophon">Last updated 13 December 2026. Sources are cited on each page; always confirm with the official source before travelling or visiting a store.</p>
+</main>
+<footer class="paper-footer">
+  <a class="paper-name small" href="/holiday-closings/">Holiday Closings</a>
+  <p>Holiday dates, closings, store hours and countdowns for the USA and UK.</p>
+  <p><a href="/holiday-closings/about/">About</a> · <a href="/holiday-closings/contact/">Contact</a></p>
+</footer>
 </body></html>
