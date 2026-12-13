@@ -1,0 +1,46 @@
+name: Unpack holidays site
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract site zip to repository root
+        run: |
+          set -euo pipefail
+          rm -rf /tmp/site-extract
+          mkdir -p /tmp/site-extract
+          unzip -q holidays-site-deploy.zip -d /tmp/site-extract
+          src=/tmp/site-extract
+          if [ ! -f "$src/index.html" ]; then
+            count=$(find "$src" -mindepth 1 -maxdepth 1 | wc -l)
+            if [ "$count" -eq 1 ]; then
+              only=$(find "$src" -mindepth 1 -maxdepth 1 -type d)
+              if [ -n "$only" ] && [ -f "$only/index.html" ]; then
+                src="$only"
+              fi
+            fi
+          fi
+          echo "Extracted root: $src"
+          ls -la "$src"
+          cp -a "$src"/. ./
+          test -f index.html
+          echo "HTML pages in repository:"
+          find . -name '*.html' -not -path './.git/*' | wc -l
+      - name: Commit extracted site files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git commit -m "Unpack holidays site files to repository root"
+          git push
